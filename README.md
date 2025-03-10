@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Darela2
+# 👋 Hi, I’m David 
 
 🌐 A newbie web developer focused on creating intuitive and dynamic websites. I want to specialize in front-end and back-end technologies, with a keen interest in building full-stack applications.
 
